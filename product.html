@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chi Tiết Sản Phẩm - Shopee Clone</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container header-container">
+            <div class="logo">
+                <a href="index.html">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span>ShopeeClone</span>
+                </a>
+            </div>
+            
+            <div class="search-bar">
+                <input type="text" placeholder="Tìm kiếm sản phẩm, thương hiệu...">
+                <button type="submit"><i class="fa-solid fa-magnifying-glass"></i></button>
+            </div>
+            
+            <div class="header-actions">
+                <div class="cart">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <span class="cart-badge">3</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="main-content container product-detail-page">
+        <div class="breadcrumb">
+            <a href="index.html">Shopee</a> <i class="fa-solid fa-angle-right"></i> <a href="#">Sản phẩm</a> <i class="fa-solid fa-angle-right"></i> <span id="breadcrumb-name">Đang tải...</span>
+        </div>
+
+        <div class="product-detail-container">
+            <!-- Ảnh sản phẩm -->
+            <div class="product-gallery">
+                <img src="" alt="Sản phẩm" class="main-image" id="product-main-image">
+                <div class="thumbnail-list">
+                    <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=200&q=80" alt="Thumb 1" class="active">
+                    <img src="https://images.unsplash.com/photo-1608231387042-66d1773070a5?auto=format&fit=crop&w=200&q=80" alt="Thumb 2">
+                    <img src="https://images.unsplash.com/photo-1551107696-a4b0c5a0d1a6?auto=format&fit=crop&w=200&q=80" alt="Thumb 3">
+                </div>
+            </div>
+
+            <!-- Thông tin sản phẩm -->
+            <div class="product-info-detail">
+                <h1 class="product-title" id="product-title">Đang tải...</h1>
+                <div class="product-stats">
+                    <span class="rating">4.9 <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></span>
+                    <span class="reviews">125 Đánh giá</span>
+                    <span class="sold" id="product-sold">0 Đã bán</span>
+                </div>
+                
+                <div class="product-price-box">
+                    <span class="old-price"></span>
+                    <span class="current-price" id="product-price">0₫</span>
+                    <span class="discount-tag">36% GIẢM</span>
+                </div>
+
+                <div class="product-options">
+                    <div class="option-row">
+                        <span class="option-label">Màu sắc</span>
+                        <div class="option-buttons">
+                            <button class="active">Đỏ Đen</button>
+                            <button>Trắng</button>
+                            <button>Xám</button>
+                        </div>
+                    </div>
+                    
+                    <div class="option-row">
+                        <span class="option-label">Kích cỡ</span>
+                        <div class="option-buttons">
+                            <button>39</button>
+                            <button class="active">40</button>
+                            <button>41</button>
+                            <button>42</button>
+                            <button>43</button>
+                        </div>
+                    </div>
+
+                    <div class="option-row">
+                        <span class="option-label">Số lượng</span>
+                        <div class="quantity-control">
+                            <button>-</button>
+                            <input type="text" value="1">
+                            <button>+</button>
+                        </div>
+                        <span class="stock-info">150 sản phẩm có sẵn</span>
+                    </div>
+                </div>
+
+                <div class="action-buttons">
+                    <button class="btn-add-to-cart"><i class="fa-solid fa-cart-plus"></i> Thêm Vào Giỏ Hàng</button>
+                    <button class="btn-buy-now">Mua Ngay</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="product-description">
+            <h2 class="section-title">MÔ TẢ SẢN PHẨM</h2>
+            <div class="desc-content">
+                <p>- Chất liệu: Vải cao cấp thoáng khí, đế cao su nguyên khối chống trơn trượt.</p>
+                <p>- Kiểu dáng: Cổ thấp, dễ phối đồ với mọi loại trang phục (quần jean, quần short, váy...).</p>
+                <p>- Thiết kế êm chân, phù hợp đi học, đi chơi, tập thể thao.</p>
+                <p>- Đóng gói đầy đủ hộp, giấy gói.</p>
+                <p>- Cam kết hàng giống hình 100%.</p>
+            </div>
+        </div>
+    </main>
+
+    <footer style="background-color: #f5f5f5; padding: 40px 0; margin-top: 60px; text-align: center; color: #777;">
+        <div class="container">
+            <p>© 2024 Shopee Clone - Đã được mô phỏng lại.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
